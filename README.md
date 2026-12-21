@@ -1,5 +1,7 @@
 # Tétouan Jewish Community Death Register (*Libro de Metim*, 1896–1971): Machine-Digitized Community Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468174.svg)](https://doi.org/10.5281/zenodo.25468174)
+
 > *Versión en español: [README.es.md](README.es.md)*
 
 An open, machine-assisted transcription and structured dataset of the **Tétouan Jewish Community Death Register (*Libro de Metim*)**, maintained by the **Hebra Kadisha of Tétouan** (Morocco) from **26 Elul 5656 (September 4, 1896)** through **10 Tishrei 5731 (October 10, 1970)** (the 76th Hebrew year spanned by the register, 5656–5731, commonly cited in the literature as 1896–1971).
@@ -69,4 +71,4 @@ In the 2011 scanned PDF (`Sintitulo.pdf`), **PDF page 16** (ledger columns 31–
 
 - **Transcription & structured data:** Dedicated to the public domain under **CC0 1.0 Universal** (see [LICENSE](LICENSE)).
 - **Original scans:** All rights remain with the Hebra Kadisha of Tétouan and `cementeriojudiotetuan.org`.
-- **Citation:** See [CITATION.cff](CITATION.cff) or use GitHub's *Cite this repository* button.
+- **Citation:** See [CITATION.cff](CITATION.cff) or use GitHub's *Cite this repository* button. DOI: [10.5281/zenodo.25468174](https://doi.org/10.5281/zenodo.25468174)

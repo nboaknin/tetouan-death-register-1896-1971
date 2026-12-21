@@ -1,5 +1,7 @@
 # Registro de Defunciones de la Comunidad Judía de Tetuán (*Libro de Metim*, 1896–1971): Conjunto de Datos Comunitario Digitalizado
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468174.svg)](https://doi.org/10.5281/zenodo.25468174)
+
 > *English version: [README.md](README.md)*
 
 Transcripción abierta asistida por inteligencia artificial y conjunto de datos estructurados del **Registro de Defunciones de la Comunidad Judía de Tetuán (*Libro de Metim*)**, llevado por la **Hebra Kadisha de Tetuán** (Marruecos) desde el **26 de Elul de 5656 (4 de septiembre de 1896)** hasta el **10 de Tishrei de 5731 (10 de octubre de 1970)** (76 años hebreos, 5656–5731, citado habitualmente como 1896–1971).
@@ -37,4 +39,4 @@ El PDF original de 2011 está escaneado en blanco y negro de 1 bit (JBIG2) y con
 
 - **Transcripciones y datos estructurados:** Dominio público bajo **CC0 1.0 Universal** (ver [LICENSE](LICENSE)).
 - **Escaneos originales:** Todos los derechos pertenecen a la Hebra Kadisha de Tetuán y a `cementeriojudiotetuan.org`.
-- **Citación:** Ver [CITATION.cff](CITATION.cff).
+- **Citación:** Ver [CITATION.cff](CITATION.cff). DOI: [10.5281/zenodo.25468174](https://doi.org/10.5281/zenodo.25468174)
