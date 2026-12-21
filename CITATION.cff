@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using these metadata."
+title: "Tétouan Jewish Community Death Register (Libro de Metim, 1896–1971): Machine-Digitized Community Dataset"
+authors:
+  - family-names: Boaknin
+    given-names: Nicolas
+version: "1.0.0"
+date-released: "2026-12-20"
+license: CC0-1.0
+keywords:
+  - Sephardic genealogy
+  - Tétouan
+  - Morocco
+  - death register
+  - Libro de Metim
+  - Hebra Kadisha
+  - Haketía
+  - Solitreo
+  - Jewish history
+references:
+  - type: book
+    title: "Libro de Metim (1896–1971), Hebra Kadisha de Tetuán"
+    url: "https://www.cementeriojudiotetuan.org/index.php?file=Page&name=DOCUMENTOS"

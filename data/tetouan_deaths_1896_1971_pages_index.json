@@ -1,0 +1,752 @@
+[
+ {
+  "chrono_seq": 1,
+  "pdf_page": 2,
+  "ledger_col_right": 1,
+  "ledger_col_left": 2,
+  "hebrew_years": "5656-5657",
+  "row_count": 47,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=2"
+ },
+ {
+  "chrono_seq": 2,
+  "pdf_page": 3,
+  "ledger_col_right": 3,
+  "ledger_col_left": 4,
+  "hebrew_years": "5657-5658",
+  "row_count": 46,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=3"
+ },
+ {
+  "chrono_seq": 3,
+  "pdf_page": 4,
+  "ledger_col_right": 5,
+  "ledger_col_left": 6,
+  "hebrew_years": "5659",
+  "row_count": 50,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=4"
+ },
+ {
+  "chrono_seq": 4,
+  "pdf_page": 5,
+  "ledger_col_right": 7,
+  "ledger_col_left": 8,
+  "hebrew_years": "5660",
+  "row_count": 49,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=5"
+ },
+ {
+  "chrono_seq": 5,
+  "pdf_page": 6,
+  "ledger_col_right": 9,
+  "ledger_col_left": 10,
+  "hebrew_years": "5660-5661",
+  "row_count": 46,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=6"
+ },
+ {
+  "chrono_seq": 6,
+  "pdf_page": 7,
+  "ledger_col_right": 11,
+  "ledger_col_left": 12,
+  "hebrew_years": "5662",
+  "row_count": 44,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=7"
+ },
+ {
+  "chrono_seq": 7,
+  "pdf_page": 8,
+  "ledger_col_right": 13,
+  "ledger_col_left": 14,
+  "hebrew_years": "5663",
+  "row_count": 47,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=8"
+ },
+ {
+  "chrono_seq": 8,
+  "pdf_page": 9,
+  "ledger_col_right": 15,
+  "ledger_col_left": 16,
+  "hebrew_years": "5664-5665",
+  "row_count": 49,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=9"
+ },
+ {
+  "chrono_seq": 9,
+  "pdf_page": 10,
+  "ledger_col_right": 17,
+  "ledger_col_left": 18,
+  "hebrew_years": "5665-5666",
+  "row_count": 49,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=10"
+ },
+ {
+  "chrono_seq": 10,
+  "pdf_page": 11,
+  "ledger_col_right": 19,
+  "ledger_col_left": 20,
+  "hebrew_years": "5666-5667",
+  "row_count": 47,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=11"
+ },
+ {
+  "chrono_seq": 11,
+  "pdf_page": 12,
+  "ledger_col_right": 21,
+  "ledger_col_left": 22,
+  "hebrew_years": "5667-5668",
+  "row_count": 52,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=12"
+ },
+ {
+  "chrono_seq": 12,
+  "pdf_page": 13,
+  "ledger_col_right": 23,
+  "ledger_col_left": 24,
+  "hebrew_years": "5668-5669",
+  "row_count": 45,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=13"
+ },
+ {
+  "chrono_seq": 13,
+  "pdf_page": 14,
+  "ledger_col_right": 25,
+  "ledger_col_left": 26,
+  "hebrew_years": "5669-5670",
+  "row_count": 45,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=14"
+ },
+ {
+  "chrono_seq": 14,
+  "pdf_page": 15,
+  "ledger_col_right": 27,
+  "ledger_col_left": 28,
+  "hebrew_years": "5670-5671",
+  "row_count": 49,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=15"
+ },
+ {
+  "chrono_seq": 15,
+  "pdf_page": 17,
+  "ledger_col_right": 29,
+  "ledger_col_left": 30,
+  "hebrew_years": "5671-5672",
+  "row_count": 46,
+  "scan_order_note": "Swapped in 2011 PDF (follows page 15 chronologically)",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=17"
+ },
+ {
+  "chrono_seq": 16,
+  "pdf_page": 16,
+  "ledger_col_right": 31,
+  "ledger_col_left": 32,
+  "hebrew_years": "5672-5673",
+  "row_count": 50,
+  "scan_order_note": "Swapped in 2011 PDF (follows page 17 chronologically)",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=16"
+ },
+ {
+  "chrono_seq": 17,
+  "pdf_page": 18,
+  "ledger_col_right": 33,
+  "ledger_col_left": 34,
+  "hebrew_years": "5673-5674",
+  "row_count": 50,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=18"
+ },
+ {
+  "chrono_seq": 18,
+  "pdf_page": 19,
+  "ledger_col_right": 35,
+  "ledger_col_left": 36,
+  "hebrew_years": "5674-5675",
+  "row_count": 48,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=19"
+ },
+ {
+  "chrono_seq": 19,
+  "pdf_page": 20,
+  "ledger_col_right": 37,
+  "ledger_col_left": 38,
+  "hebrew_years": "5675",
+  "row_count": 46,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=20"
+ },
+ {
+  "chrono_seq": 20,
+  "pdf_page": 21,
+  "ledger_col_right": 39,
+  "ledger_col_left": 40,
+  "hebrew_years": "5676-5677",
+  "row_count": 39,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=21"
+ },
+ {
+  "chrono_seq": 21,
+  "pdf_page": 22,
+  "ledger_col_right": 41,
+  "ledger_col_left": 42,
+  "hebrew_years": "5677-5678",
+  "row_count": 46,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=22"
+ },
+ {
+  "chrono_seq": 22,
+  "pdf_page": 23,
+  "ledger_col_right": 43,
+  "ledger_col_left": 44,
+  "hebrew_years": "5678-5679",
+  "row_count": 43,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=23"
+ },
+ {
+  "chrono_seq": 23,
+  "pdf_page": 24,
+  "ledger_col_right": 45,
+  "ledger_col_left": 46,
+  "hebrew_years": "5679-5680",
+  "row_count": 45,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=24"
+ },
+ {
+  "chrono_seq": 24,
+  "pdf_page": 25,
+  "ledger_col_right": 47,
+  "ledger_col_left": 48,
+  "hebrew_years": "5680",
+  "row_count": 40,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=25"
+ },
+ {
+  "chrono_seq": 25,
+  "pdf_page": 26,
+  "ledger_col_right": 49,
+  "ledger_col_left": 50,
+  "hebrew_years": "5681",
+  "row_count": 43,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=26"
+ },
+ {
+  "chrono_seq": 26,
+  "pdf_page": 27,
+  "ledger_col_right": 51,
+  "ledger_col_left": 52,
+  "hebrew_years": "5682",
+  "row_count": 50,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=27"
+ },
+ {
+  "chrono_seq": 27,
+  "pdf_page": 28,
+  "ledger_col_right": 53,
+  "ledger_col_left": 54,
+  "hebrew_years": "5682-5683",
+  "row_count": 40,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=28"
+ },
+ {
+  "chrono_seq": 28,
+  "pdf_page": 29,
+  "ledger_col_right": 55,
+  "ledger_col_left": 56,
+  "hebrew_years": "5683-5684",
+  "row_count": 37,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=29"
+ },
+ {
+  "chrono_seq": 29,
+  "pdf_page": 30,
+  "ledger_col_right": 57,
+  "ledger_col_left": 58,
+  "hebrew_years": "5684-5685",
+  "row_count": 45,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=30"
+ },
+ {
+  "chrono_seq": 30,
+  "pdf_page": 31,
+  "ledger_col_right": 59,
+  "ledger_col_left": 60,
+  "hebrew_years": "5685-5686",
+  "row_count": 47,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=31"
+ },
+ {
+  "chrono_seq": 31,
+  "pdf_page": 32,
+  "ledger_col_right": 61,
+  "ledger_col_left": 62,
+  "hebrew_years": "5686",
+  "row_count": 31,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=32"
+ },
+ {
+  "chrono_seq": 32,
+  "pdf_page": 33,
+  "ledger_col_right": 63,
+  "ledger_col_left": 64,
+  "hebrew_years": "5687",
+  "row_count": 44,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=33"
+ },
+ {
+  "chrono_seq": 33,
+  "pdf_page": 34,
+  "ledger_col_right": 65,
+  "ledger_col_left": 66,
+  "hebrew_years": "5687-5688",
+  "row_count": 39,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=34"
+ },
+ {
+  "chrono_seq": 34,
+  "pdf_page": 35,
+  "ledger_col_right": 67,
+  "ledger_col_left": 68,
+  "hebrew_years": "5688-5689",
+  "row_count": 36,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=35"
+ },
+ {
+  "chrono_seq": 35,
+  "pdf_page": 36,
+  "ledger_col_right": 69,
+  "ledger_col_left": 70,
+  "hebrew_years": "5689-5690",
+  "row_count": 39,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=36"
+ },
+ {
+  "chrono_seq": 36,
+  "pdf_page": 37,
+  "ledger_col_right": 71,
+  "ledger_col_left": 72,
+  "hebrew_years": "5690-5691",
+  "row_count": 36,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=37"
+ },
+ {
+  "chrono_seq": 37,
+  "pdf_page": 38,
+  "ledger_col_right": 73,
+  "ledger_col_left": 74,
+  "hebrew_years": "5691-5693",
+  "row_count": 34,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=38"
+ },
+ {
+  "chrono_seq": 38,
+  "pdf_page": 39,
+  "ledger_col_right": 75,
+  "ledger_col_left": 76,
+  "hebrew_years": "5693-5694",
+  "row_count": 41,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=39"
+ },
+ {
+  "chrono_seq": 39,
+  "pdf_page": 40,
+  "ledger_col_right": 77,
+  "ledger_col_left": 78,
+  "hebrew_years": "5694-5695",
+  "row_count": 32,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=40"
+ },
+ {
+  "chrono_seq": 40,
+  "pdf_page": 41,
+  "ledger_col_right": 79,
+  "ledger_col_left": 80,
+  "hebrew_years": "5695-5696",
+  "row_count": 42,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=41"
+ },
+ {
+  "chrono_seq": 41,
+  "pdf_page": 42,
+  "ledger_col_right": 81,
+  "ledger_col_left": 82,
+  "hebrew_years": "5696-5697",
+  "row_count": 39,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=42"
+ },
+ {
+  "chrono_seq": 42,
+  "pdf_page": 43,
+  "ledger_col_right": 83,
+  "ledger_col_left": 84,
+  "hebrew_years": "5697-5698",
+  "row_count": 40,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=43"
+ },
+ {
+  "chrono_seq": 43,
+  "pdf_page": 44,
+  "ledger_col_right": 85,
+  "ledger_col_left": 86,
+  "hebrew_years": "5698-5699",
+  "row_count": 37,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=44"
+ },
+ {
+  "chrono_seq": 44,
+  "pdf_page": 45,
+  "ledger_col_right": 87,
+  "ledger_col_left": 88,
+  "hebrew_years": "5699",
+  "row_count": 47,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=45"
+ },
+ {
+  "chrono_seq": 45,
+  "pdf_page": 46,
+  "ledger_col_right": 89,
+  "ledger_col_left": 90,
+  "hebrew_years": "5699-5700",
+  "row_count": 36,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=46"
+ },
+ {
+  "chrono_seq": 46,
+  "pdf_page": 47,
+  "ledger_col_right": 91,
+  "ledger_col_left": 92,
+  "hebrew_years": "5701",
+  "row_count": 36,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=47"
+ },
+ {
+  "chrono_seq": 47,
+  "pdf_page": 48,
+  "ledger_col_right": 93,
+  "ledger_col_left": 94,
+  "hebrew_years": "5702",
+  "row_count": 44,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=48"
+ },
+ {
+  "chrono_seq": 48,
+  "pdf_page": 49,
+  "ledger_col_right": 95,
+  "ledger_col_left": 96,
+  "hebrew_years": "5702-5703",
+  "row_count": 43,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=49"
+ },
+ {
+  "chrono_seq": 49,
+  "pdf_page": 50,
+  "ledger_col_right": 97,
+  "ledger_col_left": 98,
+  "hebrew_years": "5703-5704",
+  "row_count": 47,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=50"
+ },
+ {
+  "chrono_seq": 50,
+  "pdf_page": 51,
+  "ledger_col_right": 99,
+  "ledger_col_left": 100,
+  "hebrew_years": "5704-5705",
+  "row_count": 39,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=51"
+ },
+ {
+  "chrono_seq": 51,
+  "pdf_page": 52,
+  "ledger_col_right": 101,
+  "ledger_col_left": 102,
+  "hebrew_years": "5705",
+  "row_count": 30,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=52"
+ },
+ {
+  "chrono_seq": 52,
+  "pdf_page": 53,
+  "ledger_col_right": 103,
+  "ledger_col_left": 104,
+  "hebrew_years": "5706",
+  "row_count": 33,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=53"
+ },
+ {
+  "chrono_seq": 53,
+  "pdf_page": 54,
+  "ledger_col_right": 105,
+  "ledger_col_left": 106,
+  "hebrew_years": "5706",
+  "row_count": 28,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=54"
+ },
+ {
+  "chrono_seq": 54,
+  "pdf_page": 55,
+  "ledger_col_right": 107,
+  "ledger_col_left": 108,
+  "hebrew_years": "5706",
+  "row_count": 42,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=55"
+ },
+ {
+  "chrono_seq": 55,
+  "pdf_page": 56,
+  "ledger_col_right": 109,
+  "ledger_col_left": 110,
+  "hebrew_years": "5706-5707",
+  "row_count": 46,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=56"
+ },
+ {
+  "chrono_seq": 56,
+  "pdf_page": 57,
+  "ledger_col_right": 111,
+  "ledger_col_left": 112,
+  "hebrew_years": "5708-5709",
+  "row_count": 30,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=57"
+ },
+ {
+  "chrono_seq": 57,
+  "pdf_page": 58,
+  "ledger_col_right": 113,
+  "ledger_col_left": 114,
+  "hebrew_years": "5710",
+  "row_count": 27,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=58"
+ },
+ {
+  "chrono_seq": 58,
+  "pdf_page": 59,
+  "ledger_col_right": 115,
+  "ledger_col_left": 116,
+  "hebrew_years": "5711",
+  "row_count": 37,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=59"
+ },
+ {
+  "chrono_seq": 59,
+  "pdf_page": 60,
+  "ledger_col_right": 117,
+  "ledger_col_left": 118,
+  "hebrew_years": "5712",
+  "row_count": 44,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=60"
+ },
+ {
+  "chrono_seq": 60,
+  "pdf_page": 61,
+  "ledger_col_right": 119,
+  "ledger_col_left": 120,
+  "hebrew_years": "5713",
+  "row_count": 31,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=61"
+ },
+ {
+  "chrono_seq": 61,
+  "pdf_page": 62,
+  "ledger_col_right": 121,
+  "ledger_col_left": 122,
+  "hebrew_years": "5714",
+  "row_count": 35,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=62"
+ },
+ {
+  "chrono_seq": 62,
+  "pdf_page": 63,
+  "ledger_col_right": 123,
+  "ledger_col_left": 124,
+  "hebrew_years": "5715",
+  "row_count": 36,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=63"
+ },
+ {
+  "chrono_seq": 63,
+  "pdf_page": 64,
+  "ledger_col_right": 125,
+  "ledger_col_left": 126,
+  "hebrew_years": "5716",
+  "row_count": 50,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=64"
+ },
+ {
+  "chrono_seq": 64,
+  "pdf_page": 65,
+  "ledger_col_right": 127,
+  "ledger_col_left": 128,
+  "hebrew_years": "5717",
+  "row_count": 31,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=65"
+ },
+ {
+  "chrono_seq": 65,
+  "pdf_page": 66,
+  "ledger_col_right": 129,
+  "ledger_col_left": 130,
+  "hebrew_years": "5718",
+  "row_count": 34,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=66"
+ },
+ {
+  "chrono_seq": 66,
+  "pdf_page": 67,
+  "ledger_col_right": 131,
+  "ledger_col_left": 132,
+  "hebrew_years": "5719",
+  "row_count": 30,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=67"
+ },
+ {
+  "chrono_seq": 67,
+  "pdf_page": 68,
+  "ledger_col_right": 133,
+  "ledger_col_left": 134,
+  "hebrew_years": "5719-5720",
+  "row_count": 28,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=68"
+ },
+ {
+  "chrono_seq": 68,
+  "pdf_page": 69,
+  "ledger_col_right": 135,
+  "ledger_col_left": 136,
+  "hebrew_years": "5721",
+  "row_count": 39,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=69"
+ },
+ {
+  "chrono_seq": 69,
+  "pdf_page": 70,
+  "ledger_col_right": 137,
+  "ledger_col_left": 138,
+  "hebrew_years": "5722",
+  "row_count": 38,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=70"
+ },
+ {
+  "chrono_seq": 70,
+  "pdf_page": 71,
+  "ledger_col_right": 139,
+  "ledger_col_left": 140,
+  "hebrew_years": "5723",
+  "row_count": 38,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=71"
+ },
+ {
+  "chrono_seq": 71,
+  "pdf_page": 72,
+  "ledger_col_right": 141,
+  "ledger_col_left": 142,
+  "hebrew_years": "5724-5725",
+  "row_count": 35,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=72"
+ },
+ {
+  "chrono_seq": 72,
+  "pdf_page": 73,
+  "ledger_col_right": 143,
+  "ledger_col_left": 144,
+  "hebrew_years": "5725-5726",
+  "row_count": 40,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=73"
+ },
+ {
+  "chrono_seq": 73,
+  "pdf_page": 74,
+  "ledger_col_right": 145,
+  "ledger_col_left": 146,
+  "hebrew_years": "5726-5728",
+  "row_count": 36,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=74"
+ },
+ {
+  "chrono_seq": 74,
+  "pdf_page": 75,
+  "ledger_col_right": 147,
+  "ledger_col_left": 148,
+  "hebrew_years": "5728-5729",
+  "row_count": 46,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=75"
+ },
+ {
+  "chrono_seq": 75,
+  "pdf_page": 76,
+  "ledger_col_right": 149,
+  "ledger_col_left": 150,
+  "hebrew_years": "5729-5731",
+  "row_count": 28,
+  "scan_order_note": "",
+  "source_pdf_url": "https://www.cementeriojudiotetuan.org/Doc/Sintitulo.pdf#page=76"
+ }
+]
